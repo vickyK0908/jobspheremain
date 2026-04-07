@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/jobspheremain/static/css/main.c4d601fd.css",
-    "main.js": "/jobspheremain/static/js/main.a12162c9.js",
+    "main.js": "/jobspheremain/static/js/main.cb8002bb.js",
     "index.html": "/jobspheremain/index.html",
     "main.c4d601fd.css.map": "/jobspheremain/static/css/main.c4d601fd.css.map",
-    "main.a12162c9.js.map": "/jobspheremain/static/js/main.a12162c9.js.map"
+    "main.cb8002bb.js.map": "/jobspheremain/static/js/main.cb8002bb.js.map"
   },
   "entrypoints": [
     "static/css/main.c4d601fd.css",
-    "static/js/main.a12162c9.js"
+    "static/js/main.cb8002bb.js"
   ]
 }
